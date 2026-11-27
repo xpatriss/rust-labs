@@ -1,4 +1,4 @@
-# Lab 7
+# Lab 6
 
 Zadania na iteratorach. Każde jest w dwóch wersjach: pętla i łańcuch adapterów (crate `itertools` jest w zależnościach).
 
@@ -11,7 +11,7 @@ Zadania na iteratorach. Każde jest w dwóch wersjach: pętla i łańcuch adapte
 
 Osobno: dobranie typów domknięć w `wrap_call` oraz licznik `make_counter`.
 
-Szkielety funkcji są jeszcze puste (`todo!()`), więc `cargo test` na tym etapie nie przechodzi. Testy opisują oczekiwane zachowanie.
+Testy sprawdzają obie wersje rozwiązań oraz działanie `wrap_call` i `make_counter`.
 
 ```
 cargo test
